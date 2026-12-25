@@ -21,6 +21,7 @@ skills/
 | [hardware-solution](skills/hardware-solution/SKILL.md) | 嵌入式硬件方案架构：MCU/SoC 选型、电源树、接口规划、传感器/执行器、射频与连接、BOM 风险、PCB/布局约束，输出可评审的方案与验证计划 |
 | [weekly-report](skills/weekly-report/SKILL.md) | 结构化周报（Markdown）：本周重点工作、输出成果、技术/项目风险、下周计划、需协调事项；嵌套缩进列表，适配钉钉/企业微信/飞书粘贴 |
 | [apple-design](skills/apple-design/SKILL.md) | Apple Human Interface Guidelines 设计与评审：可访问性、排版、配色、布局、导航、组件、深色模式、Liquid Glass；含 HIG 分页参考资料（MIT，作者 Peilin Wu，原样收录） |
+| [nextboard](skills/nextboard/README.md) | 硬件产品 PCB 方案设计 AI Agent 插件包（NextBoard v0.2.0，MIT，来源 [LeoKemp223/NextBoard](https://github.com/LeoKemp223/NextBoard)）：含 `hardware-solution` 技能、`hardware-reviewer` 评审 agent、SessionStart hooks 与安装脚本；原样收录整个插件目录，其内嵌的 `skills/hardware-solution` 与上方独立条目内容一致 |
 
 ## 使用方式
 
