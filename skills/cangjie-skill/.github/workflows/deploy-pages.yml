@@ -1,0 +1,49 @@
+name: Deploy website to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/wechat-personal-qr.jpg"
+      - "assets/wecom-cangjie-group-qr.png"
+      - "registry/**"
+      - "schemas/**"
+      - "website/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Install, build and upload website
+        uses: withastro/action@v6
+        with:
+          path: ./website
+          node-version: 24
+        env:
+          CANONICAL_SITE_URL: https://www.cangjie-skill.com
+
+  deploy:
+    # The public site uses Cloudflare Pages. Keep the optional GitHub mirror only when enabled.
+    if: github.event_name == 'workflow_dispatch' || github.event.repository.has_pages == true
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

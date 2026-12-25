@@ -22,6 +22,8 @@ skills/
 | [weekly-report](skills/weekly-report/SKILL.md) | 结构化周报（Markdown）：本周重点工作、输出成果、技术/项目风险、下周计划、需协调事项；嵌套缩进列表，适配钉钉/企业微信/飞书粘贴 |
 | [apple-design](skills/apple-design/SKILL.md) | Apple Human Interface Guidelines 设计与评审：可访问性、排版、配色、布局、导航、组件、深色模式、Liquid Glass；含 HIG 分页参考资料（MIT，作者 Peilin Wu，原样收录） |
 | [nextboard](skills/nextboard/README.md) | 硬件产品 PCB 方案设计 AI Agent 插件包（NextBoard v0.2.0，MIT，来源 [LeoKemp223/NextBoard](https://github.com/LeoKemp223/NextBoard)）：含 `hardware-solution` 技能、`hardware-reviewer` 评审 agent、SessionStart hooks 与安装脚本；原样收录整个插件目录，其内嵌的 `skills/hardware-solution` 与上方独立条目内容一致 |
+| [nuwa-skill](skills/nuwa-skill/SKILL.md) | 女娲造人（`huashu-nuwa`）：输入人名或模糊需求，自动深度调研 → 思维框架提炼 → 生成可运行的人物视角 Skill（心智模型/决策启发式/表达 DNA）；MIT，作者花叔，来源 [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)，含 examples 与 scripts，原样收录整个仓库 |
+| [cangjie-skill](skills/cangjie-skill/SKILL.md) | 仓颉：把书、长视频、播客、课程、访谈蒸馏成一组可执行的 Agent Skills（拆书/蒸馏/造 skill）；MIT，来源 [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill)，原样收录整个仓库（含 extractors、methodology、books、website 等） |
 
 ## 使用方式
 
