@@ -18,6 +18,8 @@ skills/
 | 技能 | 说明 |
 |---|---|
 | [ai-hardware-intelligence-report](skills/ai-hardware-intelligence-report/SKILL.md) | AI 硬件行业中文情报简报（48 小时滚动窗口）：桌面机器人、陪伴机器人、智能眼镜、电子吧唧；四要素快报卡 + 深度五板块，跨源去重合并 |
+| [hardware-solution](skills/hardware-solution/SKILL.md) | 嵌入式硬件方案架构：MCU/SoC 选型、电源树、接口规划、传感器/执行器、射频与连接、BOM 风险、PCB/布局约束，输出可评审的方案与验证计划 |
+| [weekly-report](skills/weekly-report/SKILL.md) | 结构化周报（Markdown）：本周重点工作、输出成果、技术/项目风险、下周计划、需协调事项；嵌套缩进列表，适配钉钉/企业微信/飞书粘贴 |
 
 ## 使用方式
 
