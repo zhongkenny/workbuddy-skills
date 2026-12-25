@@ -1,0 +1,31 @@
+# WorkBuddy Skills
+
+个人 WorkBuddy 技能（Skill）集合仓库，集中存放可复用的 AI 助手技能包。
+
+## 目录结构
+
+```
+skills/
+  <skill-name>/
+    SKILL.md          # 技能主文件（必需）：YAML frontmatter 的 name / description + 正文指令
+    references/       # 参考资料（可选）
+    assets/           # 素材、模板（可选）
+    scripts/          # 可执行脚本（可选）
+```
+
+## 技能清单
+
+| 技能 | 说明 |
+|---|---|
+| [ai-hardware-intelligence-report](skills/ai-hardware-intelligence-report/SKILL.md) | AI 硬件行业中文情报简报（48 小时滚动窗口）：桌面机器人、陪伴机器人、智能眼镜、电子吧唧；四要素快报卡 + 深度五板块，跨源去重合并 |
+
+## 使用方式
+
+- 在 WorkBuddy 中直接引用对应 `SKILL.md` 路径，或把 `skills/<skill-name>/` 复制到 `~/.workbuddy/skills/<skill-name>/`（用户级）或 `<工作区>/.workbuddy/skills/<skill-name>/`（项目级）。
+- 新增技能：在 `skills/` 下新建以技能名命名的目录，放入 `SKILL.md`（frontmatter 必填 `name`、`description`），并在上表补充一行清单。
+
+## 约定
+
+- 一个技能一个目录，目录名与 `SKILL.md` 里的 `name` 保持一致。
+- 技能正文用中文，输出默认 Markdown。
+- 不提交密钥、令牌、运行期生成的报告与临时文件。
